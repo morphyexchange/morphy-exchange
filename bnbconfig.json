@@ -1,0 +1,19 @@
+{
+  "project": "MORPHY EXCHANGE",
+  "website": "https://morphy.exchange",
+  "network": {
+    "name": "BNB Smart Chain Mainnet",
+    "chainId": 56,
+    "rpcUrl": "https://bsc-dataseed.binance.org/",
+    "explorer": "https://bscscan.com"
+  },
+  "verifiedContracts": [
+    "0x4cD00E387622C35bDDB9b4c962C136462338BC31",
+    "0x337685fdaB40D39bd02028545a4FfA7D287cC3E2"
+  ],
+  "security": {
+    "nonCustodial": true,
+    "approvalPolicy": "exact-amount-1wei",
+    "usesEip7702": false
+  }
+}
